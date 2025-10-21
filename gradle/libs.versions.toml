@@ -9,4 +9,5 @@ ksp = "2.2.20-2.0.4"
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+dagp = "com.autonomousapps.dependency-analysis:3.1.0"
 
