@@ -2,12 +2,18 @@
 agp = "8.13.0"
 kotlin = "2.2.20"
 ksp = "2.2.20-2.0.4"
+dagger = "2.57.2"
 
 [libraries]
+dagger = { module = "com.google.dagger:dagger", version.ref = "dagger" }
+dagger-hilt = { module = "com.google.dagger:hilt-core", version.ref = "dagger" }
+dagger-hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "dagger" }
+dagger-hilt-compiler = { module = "com.google.dagger:hilt-compiler", version.ref = "dagger" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 dagp = "com.autonomousapps.dependency-analysis:3.1.0"
-
+dagger-hilt-android = { id = "com.google.dagger.hilt.android", version.ref = "dagger" }

@@ -19,5 +19,9 @@ dependencyResolutionManagement {
     }
 }
 
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
+
 rootProject.name = "DAGP-1574"
 include(":app")
+include(":feature")
+include(":lib")
